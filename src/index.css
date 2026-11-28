@@ -1,0 +1,11 @@
+* {
+  font-family: "Comfortaa", sans-serif;
+  margin: 0;
+  color: white;
+}
+body {
+  background-color: rgb(13, 18, 32);
+}
+a{
+  text-decoration: none;
+}
