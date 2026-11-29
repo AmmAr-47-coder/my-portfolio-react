@@ -11,7 +11,7 @@ returns boolean
 language sql
 stable
 as $$
-  select coalesce((auth.jwt() ->> 'email') = 'YOUR_EMAIL@example.com', false);
+  select coalesce((auth.jwt() ->> 'email') = 'shabaanammar597@gmail.com', false);
 $$;
 
 -- 2) The old password table was readable by every visitor. Remove it.

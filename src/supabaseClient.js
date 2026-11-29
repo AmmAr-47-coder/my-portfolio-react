@@ -12,6 +12,6 @@ const SUPABASE_ANON_KEY =
 // The one email address allowed to administer the site. It is not a secret,
 // the real protection is the RLS policies + Supabase Auth password.
 export const ADMIN_EMAIL =
-  import.meta.env.VITE_ADMIN_EMAIL ?? "YOUR_EMAIL@example.com";
+  import.meta.env.VITE_ADMIN_EMAIL ?? "shabaanammar597@gmail.com";
 
 export const supabase = createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
