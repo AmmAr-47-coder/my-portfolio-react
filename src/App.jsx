@@ -21,9 +21,6 @@ function App() {
   const [aboutText, setAboutText] = useState("");
   const [messages, setMessages] = useState([]);
   const [session, setSession] = useState(null);
-
-  // Admin = signed in with Supabase Auth as the admin account.
-  // (This only controls the UI; the real protection is RLS on the database.)
   const admin = session?.user?.email === ADMIN_EMAIL;
 
   // Auth session
